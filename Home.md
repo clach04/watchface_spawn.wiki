@@ -1,7 +1,4 @@
-Welcome to the watchface_spawn wiki!
-
-
-Screenshots
+## Screenshots
 
 ![basic watchface example](wiki/images/basic_watchface.png)
 ![large image, medium font example](wiki/images/144x144_time_at_bottom.png)
