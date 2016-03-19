@@ -1,3 +1,5 @@
+Experiments with different options/sizes.
+
 ## Screenshots
 
 ![basic watchface example](wiki/images/basic_watchface.png)
