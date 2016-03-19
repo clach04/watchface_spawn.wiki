@@ -1,4 +1,5 @@
 Experiments with different options/sizes.
+Based on https://github.com/clach04/watchface_framework
 
 ## Screenshots
 
