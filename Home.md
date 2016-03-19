@@ -24,5 +24,7 @@ Experiments with different options/sizes.
 
 ![smaller image, large font example](wiki/images/120x120_spawn_battery_text_and_date.png)
 ![smaller image, large font example](wiki/images/120x120_spawn_battery_drawn_and_date.png)
+![smaller image, large font example](wiki/images/120x120_spawn_battery_text_and_date_bw.png)
+![smaller image, large font example](wiki/images/120x120_spawn_battery_text_and_date_br.png)
   * Code https://github.com/clach04/watchface_spawn/tree/120x120_bigtime_at_bottom_battery_and_date
   * Import into CloudPebble https://cloudpebble.net/ide/import/github/clach04/watchface_spawn/120x120_bigtime_at_bottom_battery_and_date
