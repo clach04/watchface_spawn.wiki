@@ -1,4 +1,5 @@
-Experiments with different options/sizes.
+Experiments with different options/sizes. Mostly around Pebble Time screen res of 144×168 pixels (dot pitch 0.0465 × 0.1395 182 ppi).
+
 Based on https://github.com/clach04/watchface_framework
 
 ## Screenshots
